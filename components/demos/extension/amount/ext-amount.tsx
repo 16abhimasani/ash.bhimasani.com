@@ -30,8 +30,8 @@ const ExtensionAmountDemo: React.FC = () => {
       newValue > maxAmount
         ? maxAmount
         : newValue < minAmount
-        ? minAmount
-        : newValue;
+          ? minAmount
+          : newValue;
     setAmount(parseFloat(newAmount.toFixed(precision)));
     setInputValue(`${newAmount.toFixed(precision)}`);
   };

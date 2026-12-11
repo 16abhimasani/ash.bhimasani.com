@@ -29,7 +29,10 @@ const Phantom: React.FC = () => {
               Phantom raised $109M at a $1.2 billion valuation in January 2022
               for their Series B via Andreessen Horowitz, Paradigm, & more.
             </p>
-            <p>I worked on the Money Movement team and the Identity & Onboarding team (Dec 2022 – April 2026).</p>
+            <p>
+              I worked on the Money Movement team and the Identity & Onboarding
+              team (Dec 2022 – April 2026).
+            </p>
             <p>
               If you take a look at the product, it's really incredible to see
               how one app can redefine and propel an entire ecosystem. Phantom
@@ -42,19 +45,22 @@ const Phantom: React.FC = () => {
                 href="https://help.phantom.com/hc/en-us/articles/44799497237395-About-Phantom-Cash"
                 newTab
               />
-              &nbsp;is the wallet's first-party stablecoin — Bridge-issued, Stripe-onboarded, Apple Pay / Card / Bank funded. I led the integration end-to-end from partnership kickoff through public GA, with
+              &nbsp;is the wallet's first-party stablecoin — Bridge-issued,
+              Stripe-onboarded, Apple Pay / Card / Bank funded. I led the
+              integration end-to-end from partnership kickoff through public GA,
+              with
               <Anchor
                 content="live metrics on Dune"
                 href="https://dune.com/phantom/cash"
                 spaceBefore
                 newTab
-              />.
+              />
+              .
             </p>
           </div>
         </section>
 
         <section className="end-section">
-
           <h5 className="begin-section">Contributions</h5>
           <PostBox
             icon="/imgs/phantom/phantom-cash-brand/3%20CASH-AVATAR/SVG/CASH-AVATAR-CIRCLE.svg"
