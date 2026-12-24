@@ -1,7 +1,7 @@
 export const SITE_TITLE = "Ash Bhimasani - Designer & Engineer";
 
 export const SITE_DESCRIPTION =
-  "I am a product designer & software engineer. I build my designs.";
+  "I am a designer & engineer. I build my designs.";
 
 export const SITE_LINK = "https://ash.bhimasani.com";
 

@@ -5,16 +5,16 @@ const Intro: React.FC = () => (
   <section className="end-section">
     <h2 className="begin-section pt-0 f-700">I'm Ash Bhimasani</h2>
     <div className="lead">
-      <p>product designer & software engineer</p>
+      <p>designer & engineer</p>
       <p>
-        product
+        prev
         <Anchor
           content="@polymarket"
           href="https://twitter.com/Polymarket"
           spaceBefore
+          spaceAfter
         />
-        <br />
-        prev
+        |
         <Anchor
           content="@phantom"
           href="https://twitter.com/phantom"
