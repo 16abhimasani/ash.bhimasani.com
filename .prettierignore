@@ -12,3 +12,4 @@ yarn-error.log*
 .vercel
 **/dist
 *.min.js
+public/subcent-assets
