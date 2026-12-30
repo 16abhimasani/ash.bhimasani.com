@@ -1,9 +1,9 @@
 {
   "schema": "subcent-assets-manifest-v1",
-  "version": "1.0.0+63a255c7baeb",
-  "bundleSha256": "63a255c7baeb35b25a7ed02db78e4a8bd864a4d048d27e059545c202d6eed3b7",
-  "assetCount": 31,
-  "totalBytes": 386006,
+  "version": "1.0.0+7f287c3f7dde",
+  "bundleSha256": "7f287c3f7ddeaf1f064ed4747e0236ac9e48408b803dc34952260f35cb80045b",
+  "assetCount": 50,
+  "totalBytes": 820220,
   "defaultBasePath": "/subcent-assets",
   "immutablePrefix": "immutable",
   "assets": {
@@ -29,6 +29,29 @@
         "aapl",
         "apple",
         "aapl-services-q1"
+      ]
+    },
+    "anduril": {
+      "id": "anduril",
+      "name": "Anduril",
+      "category": "tech",
+      "format": "png",
+      "contentType": "image/png",
+      "bytes": 14620,
+      "width": 512,
+      "height": 473,
+      "viewBox": null,
+      "sha256": "b0a54821e3c9810f48e16dcde2cefae25e1f1c5d8a2e01b87eb4073bc10aec5c",
+      "sri": "sha256-sKVIIePJgQ9I4W3N4s764l4fHF2KLgG4frQHO8EK7Fw=",
+      "file": "anduril.b0a54821e3c9.png",
+      "immutablePath": "immutable/anduril.b0a54821e3c9.png",
+      "brandHex": "#FFFFFF",
+      "source": "official-brand-mark",
+      "license": "Official Brand Mark (Trademark Applies)",
+      "upstreamUrl": "https://www.anduril.com",
+      "localSource": "vendor/anduril.png",
+      "aliases": [
+        "anduril"
       ]
     },
     "anthropic": {
@@ -125,6 +148,98 @@
         "us-cpi-yoy"
       ]
     },
+    "databricks": {
+      "id": "databricks",
+      "name": "Databricks",
+      "category": "tech",
+      "format": "svg",
+      "contentType": "image/svg+xml",
+      "bytes": 422,
+      "width": 24,
+      "height": 24,
+      "viewBox": "0 0 24 24",
+      "sha256": "454aa3efdb318c655e3da2ea844e3577a9c47a20e24d20fff6489362176e5fe4",
+      "sri": "sha256-RUqj79sxjGVePaLqhE41d6nEeiDiTSD/9kiTYhduX+Q=",
+      "file": "databricks.454aa3efdb31.svg",
+      "immutablePath": "immutable/databricks.454aa3efdb31.svg",
+      "brandHex": "#FF3621",
+      "source": "simple-icons@15.22.0",
+      "license": "CC0-1.0 (Brand Trademark Applies)",
+      "upstreamUrl": "https://cdn.jsdelivr.net/npm/simple-icons@15.22.0/icons/databricks.svg",
+      "aliases": [
+        "databricks"
+      ]
+    },
+    "discord": {
+      "id": "discord",
+      "name": "Discord",
+      "category": "tech",
+      "format": "svg",
+      "contentType": "image/svg+xml",
+      "bytes": 1374,
+      "width": 24,
+      "height": 24,
+      "viewBox": "0 0 24 24",
+      "sha256": "1d364b72c9eaf1fe37d17ca88cd8fb541308dc0f3b09e2ab3b824f380b3493d5",
+      "sri": "sha256-HTZLcsnq8f430XyojNj7VBMI3A87CeKrO4JPOAs0k9U=",
+      "file": "discord.1d364b72c9ea.svg",
+      "immutablePath": "immutable/discord.1d364b72c9ea.svg",
+      "brandHex": "#5865F2",
+      "source": "simple-icons@15.22.0",
+      "license": "CC0-1.0 (Brand Trademark Applies)",
+      "upstreamUrl": "https://cdn.jsdelivr.net/npm/simple-icons@15.22.0/icons/discord.svg",
+      "aliases": [
+        "discord"
+      ]
+    },
+    "epl-ars": {
+      "id": "epl-ars",
+      "name": "Arsenal FC",
+      "category": "epl",
+      "format": "png",
+      "contentType": "image/png",
+      "bytes": 36280,
+      "width": 500,
+      "height": 500,
+      "viewBox": null,
+      "sha256": "92f1bb35662ff56dde09e1f8084221a458357a6df390bc97b2ed6495f6e39f53",
+      "sri": "sha256-kvG7NWYv9W3eCeH4CEIhpFg1em3zkLyXsu1klfbjn1M=",
+      "file": "epl-ars.92f1bb35662f.png",
+      "immutablePath": "immutable/epl-ars.92f1bb35662f.png",
+      "brandHex": "#EF0107",
+      "source": "espn-500px",
+      "license": "Editorial / Official Team Mark",
+      "upstreamUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
+      "aliases": [
+        "ars",
+        "epl-ars",
+        "arsenal"
+      ]
+    },
+    "epl-liv": {
+      "id": "epl-liv",
+      "name": "Liverpool FC",
+      "category": "epl",
+      "format": "png",
+      "contentType": "image/png",
+      "bytes": 35827,
+      "width": 500,
+      "height": 500,
+      "viewBox": null,
+      "sha256": "9f2c56faf3631eb32fb5cccd84d31827ba38fcd9dd3280f597b221711a8797de",
+      "sri": "sha256-nyxW+vNjHrMvtczNhNMYJ7o4/NndMoD1l7IhcRqHl94=",
+      "file": "epl-liv.9f2c56faf363.png",
+      "immutablePath": "immutable/epl-liv.9f2c56faf363.png",
+      "brandHex": "#C8102E",
+      "source": "espn-500px",
+      "license": "Editorial / Official Team Mark",
+      "upstreamUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
+      "aliases": [
+        "liv",
+        "epl-liv",
+        "liverpool"
+      ]
+    },
     "eth": {
       "id": "eth",
       "name": "Ethereum",
@@ -150,6 +265,30 @@
         "eth-etf-inflows"
       ]
     },
+    "eurusd": {
+      "id": "eurusd",
+      "name": "EUR/USD FX",
+      "category": "fx",
+      "format": "svg",
+      "contentType": "image/svg+xml",
+      "bytes": 425,
+      "width": 24,
+      "height": 24,
+      "viewBox": "0 0 24 24",
+      "sha256": "68c18e9de266f9bc99ce6c88bab15142389cea5e9d60fb07f6ee6b63e97bc20d",
+      "sri": "sha256-aMGOneJm+byZzmyIurFRQjic6l6dYPsH9u5rY+l7wg0=",
+      "file": "eurusd.68c18e9de266.svg",
+      "immutablePath": "immutable/eurusd.68c18e9de266.svg",
+      "brandHex": "#38BDF8",
+      "source": "lucide-static@1.96.0",
+      "license": "ISC (Lucide)",
+      "upstreamUrl": "https://cdn.jsdelivr.net/npm/lucide-static@1.96.0/icons/euro.svg",
+      "aliases": [
+        "eurusd",
+        "eurusd-5m",
+        "eur-usd"
+      ]
+    },
     "fed": {
       "id": "fed",
       "name": "Federal Reserve (FOMC)",
@@ -170,6 +309,7 @@
       "upstreamUrl": "https://cdn.jsdelivr.net/npm/lucide-static@1.96.0/icons/landmark.svg",
       "aliases": [
         "fed",
+        "fomc",
         "fomc-rate-2027-01",
         "fed-cuts-2027-count"
       ]
@@ -221,6 +361,54 @@
         "xau"
       ]
     },
+    "hype": {
+      "id": "hype",
+      "name": "Hyperliquid",
+      "category": "crypto",
+      "format": "png",
+      "contentType": "image/png",
+      "bytes": 7469,
+      "width": 180,
+      "height": 180,
+      "viewBox": null,
+      "sha256": "3afc37880910082a38dfa95411f9b8d8d8147f6d0ffabbcd356e907535510ed1",
+      "sri": "sha256-Ovw3iAkQCCo436lUEfm42NgUf20P+rvNNW6QdTVRDtE=",
+      "file": "hype.3afc37880910.png",
+      "immutablePath": "immutable/hype.3afc37880910.png",
+      "brandHex": "#97FCE4",
+      "source": "official-brand-mark",
+      "license": "Official Brand Mark (Trademark Applies)",
+      "upstreamUrl": "https://hyperliquid.xyz",
+      "localSource": "vendor/hyperliquid.png",
+      "aliases": [
+        "hype",
+        "hyperliquid",
+        "hype-2m"
+      ]
+    },
+    "kalshi": {
+      "id": "kalshi",
+      "name": "Kalshi",
+      "category": "tech",
+      "format": "png",
+      "contentType": "image/png",
+      "bytes": 4617,
+      "width": 256,
+      "height": 256,
+      "viewBox": null,
+      "sha256": "447aea20176bda42bc9956a439791b3d46360c89d661ee5c330fbdf6043a3853",
+      "sri": "sha256-RHrqIBdr2kK8mVakOXkbPUY2DInWYe5cMw+99gQ6OFM=",
+      "file": "kalshi.447aea20176b.png",
+      "immutablePath": "immutable/kalshi.447aea20176b.png",
+      "brandHex": "#00D285",
+      "source": "official-brand-mark",
+      "license": "Official Brand Mark (Trademark Applies)",
+      "upstreamUrl": "https://kalshi.com",
+      "localSource": "vendor/kalshi.png",
+      "aliases": [
+        "kalshi"
+      ]
+    },
     "nba-bos": {
       "id": "nba-bos",
       "name": "Boston Celtics",
@@ -269,6 +457,30 @@
         "cleveland-cavaliers"
       ]
     },
+    "nba-den": {
+      "id": "nba-den",
+      "name": "Denver Nuggets",
+      "category": "nba",
+      "format": "png",
+      "contentType": "image/png",
+      "bytes": 81056,
+      "width": 500,
+      "height": 500,
+      "viewBox": null,
+      "sha256": "33f295fabf1bc3ddb60dfcbefb35ab9a3a91c865752e4539778495aab27f535d",
+      "sri": "sha256-M/KV+r8bw922Dfy++zWrmjqRyGV1LkU5d4SVqrJ/U10=",
+      "file": "nba-den.33f295fabf1b.png",
+      "immutablePath": "immutable/nba-den.33f295fabf1b.png",
+      "brandHex": "#0E2240",
+      "source": "espn-500px",
+      "license": "Editorial / Official Team Mark",
+      "upstreamUrl": "https://a.espncdn.com/i/teamlogos/nba/500/den.png",
+      "aliases": [
+        "den",
+        "nba-den",
+        "denver-nuggets"
+      ]
+    },
     "nba-lal": {
       "id": "nba-lal",
       "name": "Los Angeles Lakers",
@@ -291,6 +503,30 @@
         "lal",
         "nba-lal",
         "los-angeles-lakers"
+      ]
+    },
+    "nba-nyk": {
+      "id": "nba-nyk",
+      "name": "New York Knicks",
+      "category": "nba",
+      "format": "png",
+      "contentType": "image/png",
+      "bytes": 33020,
+      "width": 500,
+      "height": 500,
+      "viewBox": null,
+      "sha256": "f37f2050c1b7f34f41a3e76549c4fb4e740dd9e330082ecd664bc587d7c44a15",
+      "sri": "sha256-838gUMG3809Bo+dlScT7TnQN2eMwCC7NZkvFh9fEShU=",
+      "file": "nba-nyk.f37f2050c1b7.png",
+      "immutablePath": "immutable/nba-nyk.f37f2050c1b7.png",
+      "brandHex": "#006BB6",
+      "source": "espn-500px",
+      "license": "Editorial / Official Team Mark",
+      "upstreamUrl": "https://a.espncdn.com/i/teamlogos/nba/500/nyk.png",
+      "aliases": [
+        "nyk",
+        "nba-nyk",
+        "new-york-knicks"
       ]
     },
     "nba-okc": {
@@ -389,6 +625,54 @@
         "cincinnati-bengals"
       ]
     },
+    "nfl-det": {
+      "id": "nfl-det",
+      "name": "Detroit Lions",
+      "category": "nfl",
+      "format": "png",
+      "contentType": "image/png",
+      "bytes": 57465,
+      "width": 500,
+      "height": 500,
+      "viewBox": null,
+      "sha256": "9776b567ebab0bd3640165e915d948d8e736e35967dfc19ce62b967cfe7b4eb1",
+      "sri": "sha256-l3a1Z+urC9NkAWXpFdlI2Oc241ln38Gc5iuWfP57TrE=",
+      "file": "nfl-det.9776b567ebab.png",
+      "immutablePath": "immutable/nfl-det.9776b567ebab.png",
+      "brandHex": "#0076B6",
+      "source": "espn-500px",
+      "license": "Editorial / Official Team Mark",
+      "upstreamUrl": "https://a.espncdn.com/i/teamlogos/nfl/500/det.png",
+      "aliases": [
+        "det",
+        "nfl-det",
+        "detroit-lions"
+      ]
+    },
+    "nfl-gb": {
+      "id": "nfl-gb",
+      "name": "Green Bay Packers",
+      "category": "nfl",
+      "format": "png",
+      "contentType": "image/png",
+      "bytes": 39188,
+      "width": 500,
+      "height": 500,
+      "viewBox": null,
+      "sha256": "7ea8154cdbff5db84d248f235c1f1c78a1a8b4cb8c14335b5886ec10ee20b00e",
+      "sri": "sha256-fqgVTNv/XbhNJI8jXB8ceKGotMuMFDNbWIbsEO4gsA4=",
+      "file": "nfl-gb.7ea8154cdbff.png",
+      "immutablePath": "immutable/nfl-gb.7ea8154cdbff.png",
+      "brandHex": "#203731",
+      "source": "espn-500px",
+      "license": "Editorial / Official Team Mark",
+      "upstreamUrl": "https://a.espncdn.com/i/teamlogos/nfl/500/gb.png",
+      "aliases": [
+        "gb",
+        "nfl-gb",
+        "green-bay-packers"
+      ]
+    },
     "nfl-kc": {
       "id": "nfl-kc",
       "name": "Kansas City Chiefs",
@@ -411,6 +695,54 @@
         "kc",
         "nfl-kc",
         "kansas-city-chiefs"
+      ]
+    },
+    "nfl-phi": {
+      "id": "nfl-phi",
+      "name": "Philadelphia Eagles",
+      "category": "nfl",
+      "format": "png",
+      "contentType": "image/png",
+      "bytes": 70332,
+      "width": 500,
+      "height": 500,
+      "viewBox": null,
+      "sha256": "2875f50f8b756ed5ea3866105b4683f5c603aa542e2c7f7870287e1d3d006100",
+      "sri": "sha256-KHX1D4t1btXqOGYQW0aD9cYDqlQuLH94cCh+HT0AYQA=",
+      "file": "nfl-phi.2875f50f8b75.png",
+      "immutablePath": "immutable/nfl-phi.2875f50f8b75.png",
+      "brandHex": "#004C54",
+      "source": "espn-500px",
+      "license": "Editorial / Official Team Mark",
+      "upstreamUrl": "https://a.espncdn.com/i/teamlogos/nfl/500/phi.png",
+      "aliases": [
+        "phi",
+        "nfl-phi",
+        "philadelphia-eagles"
+      ]
+    },
+    "nfl-sf": {
+      "id": "nfl-sf",
+      "name": "San Francisco 49ers",
+      "category": "nfl",
+      "format": "png",
+      "contentType": "image/png",
+      "bytes": 48699,
+      "width": 500,
+      "height": 500,
+      "viewBox": null,
+      "sha256": "82ae812f6c15718ce5abdd402863e8b4553fa9971e4baa5d45ff585c52948a45",
+      "sri": "sha256-gq6BL2wVcYzlq91AKGPotFU/qZceS6pdRf9YXFKUikU=",
+      "file": "nfl-sf.82ae812f6c15.png",
+      "immutablePath": "immutable/nfl-sf.82ae812f6c15.png",
+      "brandHex": "#AA0000",
+      "source": "espn-500px",
+      "license": "Editorial / Official Team Mark",
+      "upstreamUrl": "https://a.espncdn.com/i/teamlogos/nfl/500/sf.png",
+      "aliases": [
+        "sf",
+        "nfl-sf",
+        "san-francisco-49ers"
       ]
     },
     "nfp": {
@@ -457,6 +789,7 @@
       "aliases": [
         "nvda",
         "nvidia",
+        "nvda-5m",
         "nvda-q4-revenue"
       ]
     },
@@ -503,7 +836,8 @@
       "license": "CC0-1.0 (Brand Trademark Applies)",
       "upstreamUrl": "https://cdn.jsdelivr.net/npm/simple-icons@15.22.0/icons/openai.svg",
       "aliases": [
-        "openai"
+        "openai",
+        "openai-next-frontier-quarter"
       ]
     },
     "ousd": {
@@ -529,6 +863,75 @@
         "stablecoin-mcap-300b"
       ]
     },
+    "perplexity": {
+      "id": "perplexity",
+      "name": "Perplexity",
+      "category": "tech",
+      "format": "svg",
+      "contentType": "image/svg+xml",
+      "bytes": 618,
+      "width": 24,
+      "height": 24,
+      "viewBox": "0 0 24 24",
+      "sha256": "57220c29378ce5e615e7244d2fdfcf5a44fad40dad81a99f2e0e4260c726ca74",
+      "sri": "sha256-VyIMKTeM5eYV5yRNL9/PWkT61A2tgamfLg5CYMcmynQ=",
+      "file": "perplexity.57220c29378c.svg",
+      "immutablePath": "immutable/perplexity.57220c29378c.svg",
+      "brandHex": "#20B8CD",
+      "source": "simple-icons@15.22.0",
+      "license": "CC0-1.0 (Brand Trademark Applies)",
+      "upstreamUrl": "https://cdn.jsdelivr.net/npm/simple-icons@15.22.0/icons/perplexity.svg",
+      "aliases": [
+        "perplexity"
+      ]
+    },
+    "polymarket": {
+      "id": "polymarket",
+      "name": "Polymarket",
+      "category": "tech",
+      "format": "svg",
+      "contentType": "image/svg+xml",
+      "bytes": 1089,
+      "width": 2184,
+      "height": 2184,
+      "viewBox": "0 0 2184.000000 2184.000000",
+      "sha256": "1859adc68ba3c8ea4c5c2d8d4b18a5014168257d955254990eb9c168a4dbffb3",
+      "sri": "sha256-GFmtxoujyOpMXC2NSxilAUFoJX2VUlSZDrnBaKTb/7M=",
+      "file": "polymarket.1859adc68ba3.svg",
+      "immutablePath": "immutable/polymarket.1859adc68ba3.svg",
+      "brandHex": "#1652F0",
+      "source": "official-brand-mark",
+      "license": "Official Brand Mark (Trademark Applies)",
+      "upstreamUrl": "https://polymarket.com",
+      "localSource": "vendor/polymarket.svg",
+      "aliases": [
+        "polymarket"
+      ]
+    },
+    "scaleai": {
+      "id": "scaleai",
+      "name": "Scale AI",
+      "category": "tech",
+      "format": "svg",
+      "contentType": "image/svg+xml",
+      "bytes": 1047,
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32",
+      "sha256": "1b8fb2557665ff51121bf532a21a35b1c919323cd576c26a703cb5aa9f38c59e",
+      "sri": "sha256-G4+yVXZl/1ESG/Uyoho1sckZMjzVdsJqcDy1qp84xZ4=",
+      "file": "scaleai.1b8fb2557665.svg",
+      "immutablePath": "immutable/scaleai.1b8fb2557665.svg",
+      "brandHex": "#A78BFA",
+      "source": "official-brand-mark",
+      "license": "Official Brand Mark (Trademark Applies)",
+      "upstreamUrl": "https://scale.com",
+      "localSource": "vendor/scaleai.svg",
+      "aliases": [
+        "scaleai",
+        "scale-ai"
+      ]
+    },
     "sol": {
       "id": "sol",
       "name": "Solana",
@@ -550,7 +953,8 @@
       "aliases": [
         "sol",
         "solana",
-        "sol-2m"
+        "sol-2m",
+        "sol-etf-q1-inflows"
       ]
     },
     "spacex": {
@@ -573,7 +977,8 @@
       "upstreamUrl": "https://cdn.jsdelivr.net/npm/simple-icons@15.22.0/icons/spacex.svg",
       "aliases": [
         "spacex",
-        "spacex-starship-flight"
+        "spacex-starship-flight",
+        "spacex-ipo-valuation"
       ]
     },
     "spx": {
@@ -596,6 +1001,7 @@
       "upstreamUrl": "https://cdn.jsdelivr.net/npm/lucide-static@1.96.0/icons/trending-up.svg",
       "aliases": [
         "spx",
+        "spx-5m",
         "spx-6500-q1-2027"
       ]
     },
@@ -735,13 +1141,62 @@
         "usdt",
         "tether"
       ]
+    },
+    "x": {
+      "id": "x",
+      "name": "X",
+      "category": "tech",
+      "format": "svg",
+      "contentType": "image/svg+xml",
+      "bytes": 299,
+      "width": 24,
+      "height": 24,
+      "viewBox": "0 0 24 24",
+      "sha256": "693e68863eceb8dc9f72e2acd386ab9c20a10858dab2c076212f7084cb7a32fe",
+      "sri": "sha256-aT5ohj7OuNyfcuKs04arnCChCFjassB2IS9whMt6Mv4=",
+      "file": "x.693e68863ece.svg",
+      "immutablePath": "immutable/x.693e68863ece.svg",
+      "brandHex": "#FFFFFF",
+      "source": "simple-icons@15.22.0",
+      "license": "CC0-1.0 (Brand Trademark Applies)",
+      "upstreamUrl": "https://cdn.jsdelivr.net/npm/simple-icons@15.22.0/icons/x.svg",
+      "aliases": [
+        "x"
+      ]
+    },
+    "xai": {
+      "id": "xai",
+      "name": "xAI",
+      "category": "tech",
+      "format": "svg",
+      "contentType": "image/svg+xml",
+      "bytes": 367,
+      "width": 24,
+      "height": 24,
+      "viewBox": "0 0 24 24",
+      "sha256": "1f6a235e2518430a8110b92e8d716f66d400c07f65614523192e9068b934eecf",
+      "sri": "sha256-H2ojXiUYQwqBELkujXFvZtQAwH9lYUUjGS6QaLk07s8=",
+      "file": "xai.1f6a235e2518.svg",
+      "immutablePath": "immutable/xai.1f6a235e2518.svg",
+      "brandHex": "#FFFFFF",
+      "source": "official-brand-mark",
+      "license": "Official Brand Mark (Trademark Applies)",
+      "upstreamUrl": "https://x.ai",
+      "localSource": "vendor/xai.svg",
+      "aliases": [
+        "xai",
+        "grok"
+      ]
     }
   },
   "aliases": {
     "aapl": "aapl",
     "aapl-services-q1": "aapl",
+    "anduril": "anduril",
     "anthropic": "anthropic",
     "apple": "aapl",
+    "ars": "epl-ars",
+    "arsenal": "epl-ars",
     "bal": "nfl-bal",
     "baltimore-ravens": "nfl-bal",
     "bitcoin": "btc",
@@ -760,44 +1215,86 @@
     "coin": "coin",
     "coinbase": "coin",
     "cpi": "cpi",
+    "databricks": "databricks",
+    "den": "nba-den",
+    "denver-nuggets": "nba-den",
+    "det": "nfl-det",
+    "detroit-lions": "nfl-det",
+    "discord": "discord",
+    "epl-ars": "epl-ars",
+    "epl-liv": "epl-liv",
     "eth": "eth",
     "eth-2m": "eth",
     "eth-etf-inflows": "eth",
     "ethereum": "eth",
+    "eur-usd": "eurusd",
+    "eurusd": "eurusd",
+    "eurusd-5m": "eurusd",
     "fed": "fed",
     "fed-cuts-2027-count": "fed",
+    "fomc": "fed",
     "fomc-rate-2027-01": "fed",
+    "gb": "nfl-gb",
     "gdp": "gdp",
     "gold": "gold",
     "gold-15m": "gold",
+    "green-bay-packers": "nfl-gb",
+    "grok": "xai",
+    "hype": "hype",
+    "hype-2m": "hype",
+    "hyperliquid": "hype",
+    "kalshi": "kalshi",
     "kansas-city-chiefs": "nfl-kc",
     "kc": "nfl-kc",
     "lal": "nba-lal",
+    "liv": "epl-liv",
+    "liverpool": "epl-liv",
     "los-angeles-lakers": "nba-lal",
     "nba-bos": "nba-bos",
     "nba-cle": "nba-cle",
+    "nba-den": "nba-den",
     "nba-lal": "nba-lal",
+    "nba-nyk": "nba-nyk",
     "nba-okc": "nba-okc",
+    "new-york-knicks": "nba-nyk",
     "nfl-bal": "nfl-bal",
     "nfl-buf": "nfl-buf",
     "nfl-cin": "nfl-cin",
+    "nfl-det": "nfl-det",
+    "nfl-gb": "nfl-gb",
     "nfl-kc": "nfl-kc",
+    "nfl-phi": "nfl-phi",
+    "nfl-sf": "nfl-sf",
     "nfp": "nfp",
     "nvda": "nvda",
+    "nvda-5m": "nvda",
     "nvda-q4-revenue": "nvda",
     "nvidia": "nvda",
+    "nyk": "nba-nyk",
     "oil": "oil",
     "oil-2m": "oil",
     "okc": "nba-okc",
     "oklahoma-city-thunder": "nba-okc",
     "openai": "openai",
+    "openai-next-frontier-quarter": "openai",
     "ousd": "ousd",
+    "perplexity": "perplexity",
+    "phi": "nfl-phi",
+    "philadelphia-eagles": "nfl-phi",
+    "polymarket": "polymarket",
+    "san-francisco-49ers": "nfl-sf",
+    "scale-ai": "scaleai",
+    "scaleai": "scaleai",
+    "sf": "nfl-sf",
     "sol": "sol",
     "sol-2m": "sol",
+    "sol-etf-q1-inflows": "sol",
     "solana": "sol",
     "spacex": "spacex",
+    "spacex-ipo-valuation": "spacex",
     "spacex-starship-flight": "spacex",
     "spx": "spx",
+    "spx-5m": "spx",
     "spx-6500-q1-2027": "spx",
     "stablecoin-mcap-300b": "ousd",
     "stripe": "stripe",
@@ -815,6 +1312,8 @@
     "us10y": "us10y",
     "usdt": "usdt",
     "wti": "oil",
+    "x": "x",
+    "xai": "xai",
     "xau": "gold"
   },
   "matchups": {
@@ -823,9 +1322,24 @@
       "home": "nfl-cin",
       "league": "NFL"
     },
+    "nfl-kc-buf-2026-12-31": {
+      "away": "nfl-kc",
+      "home": "nfl-buf",
+      "league": "NFL"
+    },
     "nfl-kc-buf-2027-01-18": {
       "away": "nfl-kc",
       "home": "nfl-buf",
+      "league": "NFL"
+    },
+    "nfl-phi-det-2026-12-31": {
+      "away": "nfl-phi",
+      "home": "nfl-det",
+      "league": "NFL"
+    },
+    "nfl-sf-gb-2026-12-31": {
+      "away": "nfl-sf",
+      "home": "nfl-gb",
       "league": "NFL"
     },
     "nba-cle-bos-2026-12-28": {
@@ -833,10 +1347,25 @@
       "home": "nba-bos",
       "league": "NBA"
     },
+    "nba-lal-okc-2026-12-29": {
+      "away": "nba-lal",
+      "home": "nba-okc",
+      "league": "NBA"
+    },
     "nba-lal-okc-2027-01-12": {
       "away": "nba-lal",
       "home": "nba-okc",
       "league": "NBA"
+    },
+    "nba-nyk-den-2026-12-29": {
+      "away": "nba-nyk",
+      "home": "nba-den",
+      "league": "NBA"
+    },
+    "epl-ars-liv-2026-12-30": {
+      "away": "epl-ars",
+      "home": "epl-liv",
+      "league": "EPL"
     }
   }
 }
