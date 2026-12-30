@@ -7,8 +7,8 @@ const AboutMe: React.FC = () => (
     <h2 className="begin-section pt-0">Konnichi wa, I'm Ash &nbsp;👋🏼</h2>
     <div className="lead end-section">
       <p>
-        I am a designer & engineer interested in building
-        experiences people love.
+        I am a designer & engineer interested in building experiences people
+        love.
       </p>
       <p>My hobbies include BJJ, watching movies, and imagining the future.</p>
     </div>
